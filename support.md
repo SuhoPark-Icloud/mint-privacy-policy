@@ -1,24 +1,35 @@
-# Mint 지원
+# Mint 지원 / Mint Support
 
-Mint(가계부 공유 앱) 이용 중 궁금한 점이나 문제가 있으시면 아래 이메일로 연락해 주세요.
+[English support](#english)
 
-**mint.app.support@gmail.com**
+## 한국어
 
-## 자주 묻는 질문
+첫 가계부를 만들거나 첫 거래를 저장하는 중 막혔다면 알려 주세요.
 
-**Q. 공유방 초대가 안 돼요.**
-A. 초대를 보내는 분과 받는 분 모두 iPhone 설정에서 iCloud에 로그인되어 있어야 합니다. 설정 > [내 이름] > iCloud에서 로그인 상태를 확인해 주세요.
+[Mint 지원팀에 이메일 쓰기](mailto:mint.app.support@gmail.com?subject=Mint%20%EC%A7%80%EC%9B%90) · mint.app.support@gmail.com
 
-**Q. 데이터는 어디에 저장되나요?**
-A. Mint는 별도의 서버를 운영하지 않습니다. 모든 데이터는 사용자의 Apple iCloud 계정(CloudKit)에만 저장되며, 공유방으로 공유한 경우에만 초대한 구성원과 공유됩니다.
+어느 화면에서 무엇을 하려 했는지와 화면에 나온 오류 문구를 적어 주세요. 알고 계시면 Mint 버전과 iOS 버전도 도움이 됩니다. 거래 내역, 금액, 초대 링크, Apple 계정 정보는 보내지 마세요.
 
-**Q. 알림이 오지 않아요.**
-A. 기기 설정 > 알림 > Mint에서 알림이 허용되어 있는지 확인해 주세요.
+### 자주 묻는 질문
 
-## 개인정보처리방침
+- **공유 가계부에 초대할 수 없어요.** 초대하는 사람과 받는 사람 모두 기기 설정에서 iCloud에 로그인했는지 확인해 주세요.
+- **가계부는 어디에 저장되나요?** Mint는 Apple iCloud를 사용해 가계부를 동기화합니다. 가계부를 공유하면 초대한 참여자와 해당 가계부를 함께 사용합니다.
+- **알림이 오지 않아요.** 기기 설정에서 Mint에 알림이 허용되어 있는지 확인해 주세요.
 
-[개인정보처리방침 보기](./)
+[개인정보처리방침](./)
 
-## 문의
+## English
 
-버그 제보, 기능 제안 등 무엇이든 위 이메일로 보내주시면 확인 후 답변드리겠습니다.
+If you got stuck creating your first ledger or saving your first transaction, tell us where it happened.
+
+[Email Mint support](mailto:mint.app.support@gmail.com?subject=Mint%20support) · mint.app.support@gmail.com
+
+Tell us which screen you were on, what you tried to do, and any error message you saw. Include your Mint and iOS versions if you know them. Please leave out transaction details, amounts, invitation links, and Apple Account information.
+
+### Common questions
+
+- **I can’t invite someone to a shared ledger.** Check that both people are signed in to iCloud in their device settings.
+- **Where is my ledger stored?** Mint uses Apple iCloud to sync your ledgers. When you share a ledger, the people you invite can use that ledger with you.
+- **I’m not getting notifications.** Check that your device settings allow notifications from Mint.
+
+[Privacy policy](./)
