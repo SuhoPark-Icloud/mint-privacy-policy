@@ -4,6 +4,14 @@
 
 ## 한국어
 
+### 처음 시작하기
+
+1. Mint에서 **새 가계부 추가**나 **+** 버튼을 누르고 가계부 이름을 입력한 뒤 **만들기**를 누르세요. 월 예산은 나중에 설정해도 됩니다.
+2. 만든 가계부를 열고 **거래 추가**나 **+** 버튼을 누르세요. **지출** 또는 **수입**을 선택하고 금액을 입력한 뒤 **저장하기**를 누르세요.
+3. 함께 쓰려면 가계부 목록으로 돌아가 해당 카드의 **⋯ → 공유**를 누르고 iCloud 공유 화면에서 초대를 보내세요. 상대방은 iCloud에 로그인한 iPhone에 Mint를 설치하고 받은 초대 링크를 열면 됩니다.
+
+### 도움받기
+
 첫 가계부를 만들거나 첫 거래를 저장하는 중 막혔다면 알려 주세요.
 
 [Mint 지원팀에 이메일 쓰기](mailto:mint.app.support@gmail.com?subject=Mint%20%EC%A7%80%EC%9B%90) · mint.app.support@gmail.com
@@ -19,6 +27,14 @@
 [개인정보처리방침](./)
 
 ## English
+
+### Getting started
+
+1. In Mint, tap **Add a ledger** or the **+** button, name your ledger, then tap **Create ledger**. You can set a monthly budget later.
+2. Open your ledger and tap **Add transaction** or the **+** button. Select **Expense** or **Income**, enter the amount, then tap **Save**.
+3. To use the ledger together, return to the ledger list, tap **⋯ → Share** on the ledger card, and send an invitation from the iCloud sharing sheet. The other person installs Mint on an iPhone signed in to iCloud, then opens the invitation link.
+
+### Get help
 
 If you got stuck creating your first ledger or saving your first transaction, tell us where it happened.
 
