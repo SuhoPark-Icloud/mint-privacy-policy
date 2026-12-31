@@ -25,7 +25,7 @@
 - **가계부는 어디에 저장되나요?** Mint는 Apple iCloud를 사용해 가계부를 동기화합니다. 가계부를 공유하면 초대한 참여자와 해당 가계부를 함께 사용합니다.
 - **월급이나 카드값 날짜가 주말·공휴일과 달라요.** 1.16.0부터 반복 거래마다 **그대로**, **직전 영업일**, **다음 영업일** 중에서 고를 수 있습니다. 거래를 입력할 때 반복을 켜면 나옵니다. 한국의 공휴일과 대체공휴일을 기준으로 하며, 갑자기 정해진 임시공휴일은 앱을 업데이트해야 반영됩니다.
 - **직접 만든 카테고리가 상대방에게 "기타"로 보여요.** 직접 만든 카테고리와 휴일 조정은 1.16.0부터 쓸 수 있습니다. 함께 쓰는 사람 모두 App Store에서 Mint를 1.16.0 이상으로 업데이트해 주세요. 이전 버전에서 그 거래를 고쳐 저장하면 카테고리가 "기타"로 바뀝니다.
-- **알림이 오지 않아요.** 기기 설정에서 Mint에 알림이 허용되어 있는지 확인해 주세요. 1.16.0 이하에서는 앱 전환 화면에서 Mint를 위로 밀어 종료하면 상대방이 추가한 거래의 알림이 오지 않을 수 있습니다. 이때는 Mint를 다시 열면 새 거래를 불러옵니다.
+- **알림이 오지 않아요.** 기기 설정에서 Mint에 알림이 허용되어 있는지 확인해 주세요. 1.17.0부터는 앱을 완전히 종료해도 공유 가계부의 새 거래를 알려 드립니다. 1.16.0 이하에서는 종료한 동안 알림이 오지 않을 수 있으니 App Store에서 업데이트해 주세요.
 
 [개인정보처리방침](./)
 
@@ -52,6 +52,6 @@ Tell us which screen you were on, what you tried to do, and any error message yo
 - **Where is my ledger stored?** Mint uses Apple iCloud to sync your ledgers. When you share a ledger, the people you invite can use that ledger with you.
 - **My payday or bill date shifts on weekends and holidays.** Starting with version 1.16.0, each recurring transaction can keep its date or move to the previous or next workday. The option appears when you turn on repeat for a transaction. It follows South Korean public holidays. Holidays announced at short notice need an app update.
 - **My own category shows as “Other” for someone else.** Custom categories and workday adjustment need version 1.16.0 or later. Ask everyone who shares the ledger to update Mint from the App Store. If someone edits and saves that transaction in an earlier version, its category changes to “Other.”
-- **I’m not getting notifications.** Check that your device settings allow notifications from Mint. In version 1.16.0 and earlier, you may not be notified about other people’s transactions after you swipe Mint away in the App Switcher. Open Mint again to load new transactions.
+- **I’m not getting notifications.** Check that your device settings allow notifications from Mint. Starting with version 1.17.0, Mint can notify you about new transactions in shared ledgers even when the app is fully closed. In version 1.16.0 and earlier, notifications may not arrive while Mint is closed, so update from the App Store.
 
 [Privacy policy](./privacy-en.html)
